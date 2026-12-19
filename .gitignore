@@ -1,0 +1,19 @@
+# OS / editor
+.DS_Store
+.vscode/
+.ipynb_checkpoints/
+.Rhistory
+.RData
+.Rproj.user/
+# Python environments
+.venv/
+venv/
+__pycache__/
+# Local tool folders
+.remember/
+# Full image dataset (~18 GB) is not tracked; only sample_data/ is
+data/
+*.ome.tif
+*.pt
+*.pth
+*.h5
